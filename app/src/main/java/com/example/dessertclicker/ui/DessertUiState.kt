@@ -7,4 +7,5 @@ data class DessertUiState(
     val currentDessertImageId: Int = 0,
     val currentDessertPrice: Int = 0
 
+
 )
